@@ -1,0 +1,12 @@
+com\example\educationalqualityproject\service\StudentService.class
+com\example\educationalqualityproject\service\TeacherService.class
+com\example\educationalqualityproject\controller\api\StudentApiController.class
+com\example\educationalqualityproject\controller\TeacherController.class
+com\example\educationalqualityproject\EducationalQualityProjectApplication.class
+com\example\educationalqualityproject\controller\StudentController.class
+com\example\educationalqualityproject\controller\api\TeacherApiController.class
+com\example\educationalqualityproject\controller\HomeController.class
+com\example\educationalqualityproject\entity\Teacher.class
+com\example\educationalqualityproject\repository\StudentRepository.class
+com\example\educationalqualityproject\entity\Student.class
+com\example\educationalqualityproject\repository\TeacherRepository.class
